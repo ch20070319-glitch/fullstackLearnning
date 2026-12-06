@@ -1,0 +1,16 @@
+{
+  "name": "fullstacklearnning",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  
+  "devDependencies": {
+    "vite": "^8.4.1"
+  },
+  "dependencies": {
+    "animejs": "^5.0.0"
+  }
+}
